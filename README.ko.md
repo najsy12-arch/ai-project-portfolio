@@ -19,6 +19,8 @@
 
 실제 제품에서 쓰던 기능을 독립 도구로 분리해 예제와 테스트를 붙여 공개합니다. 운영 앱과 개인 데이터는 분리합니다. **소스 프리뷰**는 코드를 볼 수 있지만 아래 프리뷰에는 재사용 라이선스가 아직 없습니다. 기존 데모는 따로 모았습니다.
 
+**어떻게 만들었나:** 시험지에서 한글과 수식이 따로 줄바꿈되는 문제, 화면이 꺼진 뒤 공부 시간을 복원하는 문제, 공유 가계부의 데이터를 가구별로 분리하는 문제처럼 실제 앱을 만들며 마주친 필요에서 출발했습니다. 기존 로직을 분리하거나 공개용 예제로 다시 작성했고, 원본 앱과는 별도 저장소입니다.
+
 <!-- public-projects:start -->
 
 ### 교육·문서 도구
@@ -37,6 +39,11 @@
 - **[여행 경로 타임라인](https://github.com/najsy12-arch/itinerary-route-timeline)**: 지도·타일·API 키 없이 거리 기준으로 경로 애니메이션의 위치를 계산합니다.
 - **[Godot 헤드리스 실행 검사](https://github.com/najsy12-arch/godot-headless-smoke)**: 창 없이 Godot 프로젝트를 실행해 종료 상태·오류·성공 로그를 확인합니다.
 - **[절차적으로 만드는 3D 가구](https://github.com/najsy12-arch/procedural-room-furniture)**: Three.js 기본 도형으로 소파·의자·테이블 등 가구를 만듭니다. 실제 집 구조는 포함하지 않습니다.
+
+### 공유·권한 도구
+
+- **[Supabase 초대형 공유 공간](https://github.com/najsy12-arch/supabase-invite-only-workspace)**: 계정에 묶인 초대와 멤버 전용 메모의 권한을 가짜 공유 공간 두 개로 검증합니다.
+- **[일시적 방 위치 공유 규칙](https://github.com/najsy12-arch/ephemeral-room-location)**: 같은 방에서만 동의 기반 위치 표시·만료·철회를 처리하는 예제입니다. 실제 GPS나 서버 연동은 없습니다.
 
 ### 공개 데모
 

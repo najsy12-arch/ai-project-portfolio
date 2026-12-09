@@ -19,6 +19,8 @@
 
 I publish standalone tools with examples and tests while keeping production apps and private data separate. **Source previews** are publicly readable; no reuse license has been added to the previews below. The demos are listed separately.
 
+**Where these came from:** I built these tools around problems I ran into while shipping apps: keeping Korean text and formulas together on exam papers, restoring study timers after suspension, and isolating data between shared budget spaces. Some repos extract existing logic; others reimplement the pattern as a small, tested example. The public repos are separate from the original apps.
+
 <!-- public-projects:start -->
 
 ### Education and document tools
@@ -37,6 +39,11 @@ I publish standalone tools with examples and tests while keeping production apps
 - **[Itinerary Route Timeline](https://github.com/najsy12-arch/itinerary-route-timeline)**: Distance-based route sampling for itinerary animations, without maps, tiles or API keys.
 - **[Godot Headless Smoke Runner](https://github.com/najsy12-arch/godot-headless-smoke)**: Run a Godot project without a window and check exit status, errors and a success marker.
 - **[Procedural Room Furniture](https://github.com/najsy12-arch/procedural-room-furniture)**: Create sofa, armchair, coffee-table and pouf meshes from Three.js primitives; no real home layout.
+
+### Sharing and permissions
+
+- **[Supabase Invite-Only Workspace](https://github.com/najsy12-arch/supabase-invite-only-workspace)**: A standalone PostgreSQL example for account-bound invites and members-only notes, tested with two synthetic workspaces.
+- **[Ephemeral Room Location](https://github.com/najsy12-arch/ephemeral-room-location)**: An in-memory, opt-in policy for same-room markers, expiry and revocation. No GPS or network integration.
 
 ### Public demos
 

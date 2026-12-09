@@ -72,6 +72,24 @@
     "kind": "preview"
   },
   {
+    "repo": "supabase-invite-only-workspace",
+    "en": "Supabase Invite-Only Workspace",
+    "ko": "Supabase 초대형 공유 공간",
+    "summaryEn": "A standalone PostgreSQL example for account-bound invites and members-only notes, tested with two synthetic workspaces.",
+    "summaryKo": "계정에 묶인 초대와 멤버 전용 메모의 권한을 가짜 공유 공간 두 개로 검증합니다.",
+    "group": "sharing",
+    "kind": "preview"
+  },
+  {
+    "repo": "ephemeral-room-location",
+    "en": "Ephemeral Room Location",
+    "ko": "일시적 방 위치 공유 규칙",
+    "summaryEn": "An in-memory, opt-in policy for same-room markers, expiry and revocation. No GPS or network integration.",
+    "summaryKo": "같은 방에서만 동의 기반 위치 표시·만료·철회를 처리하는 예제입니다. 실제 GPS나 서버 연동은 없습니다.",
+    "group": "sharing",
+    "kind": "preview"
+  },
+  {
     "repo": "academy-ai-lesson-review",
     "en": "Academy AI Lesson Review",
     "ko": "학원 AI 수업 리뷰 데모",

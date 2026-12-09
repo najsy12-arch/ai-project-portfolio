@@ -6,6 +6,7 @@ const groups = [
   ["education", "Education and document tools", "교육·문서 도구"],
   ["focus", "Focus and activity tools", "집중·활동 도구"],
   ["creative", "Creative and game-development tools", "창작·게임 개발 도구"],
+  ["sharing", "Sharing and permissions", "공유·권한 도구"],
   ["demo", "Public demos", "공개 데모"],
 ];
 const names = new Set();
