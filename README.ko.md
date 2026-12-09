@@ -30,7 +30,7 @@
 
 ### 집중·활동 도구
 
-- **[집중 세션 잠금 규칙](https://github.com/najsy12-arch/focus-session-lock-kit)**: 즉시·지연·정시 해제 규칙만 담았습니다. 기기 감시나 실제 차단 기능은 없습니다.
+- **[집중 세션 잠금 규칙](https://github.com/najsy12-arch/focus-session-lock-kit)**: 집중 잠금·해제 규칙과 웹·Capacitor의 화면 이탈·자리 유지 예제입니다. 다른 앱은 감시하지 않습니다.
 - **[복원 가능한 세션 타이머](https://github.com/najsy12-arch/resumable-session-clock)**: 백그라운드 타이머에 의존하지 않고, 시각 기록으로 일시 정지·재개·복원을 계산합니다.
 - **[러닝 페이스 엔진](https://github.com/najsy12-arch/running-pace-engine)**: 러닝 상태와 페이스메이커 추종을 계산합니다. 테스트는 합성 시나리오만 사용합니다.
 

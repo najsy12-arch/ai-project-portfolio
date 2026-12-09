@@ -30,7 +30,7 @@ I publish standalone tools with examples and tests while keeping production apps
 
 ### Focus and activity tools
 
-- **[Focus Session Lock Kit](https://github.com/najsy12-arch/focus-session-lock-kit)**: Policy-only rules for immediate, delayed and timed release; no device monitoring or native blocker.
+- **[Focus Session Lock Kit](https://github.com/najsy12-arch/focus-session-lock-kit)**: Focus lock and release rules, plus own-app away signals and seat hold for web and Capacitor; no other-app monitoring.
 - **[Resumable Session Clock](https://github.com/najsy12-arch/resumable-session-clock)**: Timestamp-based pause, resume and restore without relying on background ticks.
 - **[Running Pace Engine](https://github.com/najsy12-arch/running-pace-engine)**: Deterministic running-status and pace-following logic with synthetic scenarios.
 

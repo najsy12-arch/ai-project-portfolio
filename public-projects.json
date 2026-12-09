@@ -21,8 +21,8 @@
     "repo": "focus-session-lock-kit",
     "en": "Focus Session Lock Kit",
     "ko": "집중 세션 잠금 규칙",
-    "summaryEn": "Policy-only rules for immediate, delayed and timed release; no device monitoring or native blocker.",
-    "summaryKo": "즉시·지연·정시 해제 규칙만 담았습니다. 기기 감시나 실제 차단 기능은 없습니다.",
+    "summaryEn": "Focus lock and release rules, plus own-app away signals and seat hold for web and Capacitor; no other-app monitoring.",
+    "summaryKo": "집중 잠금·해제 규칙과 웹·Capacitor의 화면 이탈·자리 유지 예제입니다. 다른 앱은 감시하지 않습니다.",
     "group": "focus",
     "kind": "preview"
   },
