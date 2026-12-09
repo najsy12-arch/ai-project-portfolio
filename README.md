@@ -25,7 +25,7 @@ I publish standalone tools with examples and tests while keeping production apps
 
 ### Education and document tools
 
-- **[Korean Math Typesetting Kit](https://github.com/najsy12-arch/korean-math-typesetting)**: Line-break hints for Korean text and LaTeX, including attached particles and top-level equations.
+- **[Korean Math Typesetting Kit](https://github.com/najsy12-arch/korean-math-typesetting)**: Korean and LaTeX line-breaking rules, an interactive text demo, and monochrome SVG examples for worksheet graphs.
 - **[Korean Receipt Total Parser](https://github.com/najsy12-arch/korean-receipt-total-parser)**: Extract explicit KRW totals from receipt text, withhold ambiguous values and use synthetic examples only.
 
 ### Focus and activity tools
