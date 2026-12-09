@@ -4,7 +4,7 @@
 
 **AI 코딩 에이전트를 이끌고 문제 발견, 요구사항 정의, 시스템 설계, 개발 관리, 품질 검증, 출시까지 처음부터 끝까지 주도합니다.**
 
-[English](README.md) · [한국어](README.ko.md)
+[English](README.md) · [한국어](README.ko.md) · [공개 코드와 데모](#public-projects)
 
 ![앱스토어 출시](https://img.shields.io/badge/%EC%95%B1%EC%8A%A4%ED%86%A0%EC%96%B4%20%EC%B6%9C%EC%8B%9C-3%EA%B0%9C-0a84ff)
 ![저장소](https://img.shields.io/badge/%EC%A0%80%EC%9E%A5%EC%86%8C-18%EA%B0%9C-2ea44f)
@@ -12,6 +12,38 @@
 ![AI 에이전트](https://img.shields.io/badge/%EA%B0%9C%EB%B0%9C-Claude%20Code%20%C2%B7%20Codex-d97757)
 
 </div>
+
+<a id="public-projects"></a>
+
+## 공개 코드와 데모
+
+실제 제품에서 쓰던 기능을 독립 도구로 분리해 예제와 테스트를 붙여 공개합니다. 운영 앱과 개인 데이터는 분리합니다. **소스 프리뷰**는 코드를 볼 수 있지만 아래 프리뷰에는 재사용 라이선스가 아직 없습니다. 기존 데모는 따로 모았습니다.
+
+<!-- public-projects:start -->
+
+### 교육·문서 도구
+
+- **[한국어 수식 줄바꿈](https://github.com/najsy12-arch/korean-math-typesetting)**: 한국어 조사와 LaTeX 수식을 묶고 긴 식의 줄바꿈 후보를 계산합니다.
+- **[한국어 영수증 결제금액 파서](https://github.com/najsy12-arch/korean-receipt-total-parser)**: 영수증 텍스트에서 원화 결제금액을 찾고 애매하면 비워둡니다. 예제는 가짜 데이터만 사용합니다.
+
+### 집중·활동 도구
+
+- **[집중 세션 잠금 규칙](https://github.com/najsy12-arch/focus-session-lock-kit)**: 즉시·지연·정시 해제 규칙만 담았습니다. 기기 감시나 실제 차단 기능은 없습니다.
+- **[복원 가능한 세션 타이머](https://github.com/najsy12-arch/resumable-session-clock)**: 백그라운드 타이머에 의존하지 않고, 시각 기록으로 일시 정지·재개·복원을 계산합니다.
+- **[러닝 페이스 엔진](https://github.com/najsy12-arch/running-pace-engine)**: 러닝 상태와 페이스메이커 추종을 계산합니다. 테스트는 합성 시나리오만 사용합니다.
+
+### 창작·게임 개발 도구
+
+- **[여행 경로 타임라인](https://github.com/najsy12-arch/itinerary-route-timeline)**: 지도·타일·API 키 없이 거리 기준으로 경로 애니메이션의 위치를 계산합니다.
+- **[Godot 헤드리스 실행 검사](https://github.com/najsy12-arch/godot-headless-smoke)**: 창 없이 Godot 프로젝트를 실행해 종료 상태·오류·성공 로그를 확인합니다.
+- **[절차적으로 만드는 3D 가구](https://github.com/najsy12-arch/procedural-room-furniture)**: Three.js 기본 도형으로 소파·의자·테이블 등 가구를 만듭니다. 실제 집 구조는 포함하지 않습니다.
+
+### 공개 데모
+
+- **[학원 AI 수업 리뷰 데모](https://github.com/najsy12-arch/academy-ai-lesson-review)**: 실제 학원 기록 대신 가상 데이터로 보여주는 데모입니다.
+- **[Our Run 한 페이지 데모](https://github.com/najsy12-arch/our_run)**: 공개된 소규모 한 페이지 데모입니다.
+
+<!-- public-projects:end -->
 
 ## 핵심 성과
 
@@ -223,29 +255,24 @@ flowchart LR
 
 ---
 
-## 오픈소스 방향
+## 앞으로 공개할 후보
 
-지금 공개된 저장소는 작은 2개입니다: [academy-ai-lesson-review](https://github.com/najsy12-arch/academy-ai-lesson-review)(가짜 데이터 시연), [our_run](https://github.com/najsy12-arch/our_run)(한 페이지 시연). 주요 상용·내부용 프로젝트는 비공개로 유지하고, 개인 데이터와 상관없는 아래의 재사용 가능한 독립 도구를 앞으로 오픈소스로 공개할 계획입니다. 아직 배포한 소프트웨어가 아니라 **계획** 입니다.
+아래는 아직 공개하지 않은 후보이며, 출시 시점은 정하지 않았습니다. 운영 코드와 비공개 데이터는 분리합니다.
 
 | 후보 | 출처 | 하는 일 |
 |---|---|---|
-| **한국어 수학 조판 도구** | 매쓰덕 | 한국어 글 속 수식 줄바꿈 규칙, 정답표 배치, LLM 출력의 흔한 LaTeX·JSON 실수 고치기 |
 | **검증형 LLM 문제 생성기** | 매쓰덕 | 생성 → 정답 안 보고 풀기 → 비교 → 다시 생성, 통과·수정·탈락 기록 형식 |
 | **AI 그림용 안전 SVG** | 매쓰덕 | 허용 목록 SVG 정화 + 안전한 수식 계산기(`eval` 없음) |
 | **가벼운 Postgres 되돌리기** | 매쓰덕 | 스크립트가 바꿀 행만 백업, 명령 하나로 복원 |
-| **Godot 헤드리스 자동 검사** | Hero Defense | 올리기 전마다 게임을 헤드리스로 자동 플레이하고 오류 로그가 있으면 실패 |
 | **게임 소리 합성기** | 천명 | 코드로 만드는 저작권 걱정 없는 효과음·음악 |
 | **에이전트 운영 키트** | 전체 저장소 | `STATUS.md`/`HANDOFF.md` 양식, 에이전트 역할 문서, 승인 규칙 |
-
-공개하기 전에 개인 데이터를 빼고, 테스트와 라이선스(코드는 MIT), 사용 문서를 붙입니다.
 
 ## 다음 계획
 
 - 문제은행 숫자를 운영 DB에서 직접 확인하고, 사람 검토 상태를 기록하기.
 - 비공개 테스트 중인 앱들의 안드로이드 정식 출시.
 - 독서실 재방문율 올리기(7일 재방문 12~20%).
-- 첫 오픈소스 패키지로 한국어 수학 조판 도구 공개.
 
 ---
 
-<sub>숫자는 2026-11-30 기준 Git 기록과 프로젝트 기록에서 가져왔고, 확인되지 않은 것은 따로 표시했습니다. 이 저장소에는 소스 코드, 학생 정보, 학원 내부 데이터, 저작권이 있는 문항 원문, 가족 재무 정보가 들어 있지 않습니다.</sub>
+<sub>숫자는 2026-11-30 기준 Git 기록과 프로젝트 기록에서 가져왔고, 확인되지 않은 것은 따로 표시했습니다. 이 저장소에는 운영 앱 소스 코드, 학생 정보, 학원 내부 데이터, 저작권이 있는 문항 원문, 가족 재무 정보가 들어 있지 않습니다.</sub>

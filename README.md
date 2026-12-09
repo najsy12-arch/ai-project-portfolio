@@ -4,7 +4,7 @@
 
 **I lead AI coding agents end to end: finding the problem, defining requirements, designing the system, managing development, verifying quality, and releasing to real users.**
 
-[English](README.md) · [한국어](README.ko.md)
+[English](README.md) · [한국어](README.ko.md) · [Public code & demos](#public-projects)
 
 ![App Store releases](https://img.shields.io/badge/App%20Store%20releases-3-0a84ff)
 ![Repositories](https://img.shields.io/badge/repositories-18-2ea44f)
@@ -12,6 +12,38 @@
 ![Built with AI agents](https://img.shields.io/badge/built%20with-Claude%20Code%20%C2%B7%20Codex-d97757)
 
 </div>
+
+<a id="public-projects"></a>
+
+## Public code & demos
+
+I publish standalone tools with examples and tests while keeping production apps and private data separate. **Source previews** are publicly readable; no reuse license has been added to the previews below. The demos are listed separately.
+
+<!-- public-projects:start -->
+
+### Education and document tools
+
+- **[Korean Math Typesetting Kit](https://github.com/najsy12-arch/korean-math-typesetting)**: Line-break hints for Korean text and LaTeX, including attached particles and top-level equations.
+- **[Korean Receipt Total Parser](https://github.com/najsy12-arch/korean-receipt-total-parser)**: Extract explicit KRW totals from receipt text, withhold ambiguous values and use synthetic examples only.
+
+### Focus and activity tools
+
+- **[Focus Session Lock Kit](https://github.com/najsy12-arch/focus-session-lock-kit)**: Policy-only rules for immediate, delayed and timed release; no device monitoring or native blocker.
+- **[Resumable Session Clock](https://github.com/najsy12-arch/resumable-session-clock)**: Timestamp-based pause, resume and restore without relying on background ticks.
+- **[Running Pace Engine](https://github.com/najsy12-arch/running-pace-engine)**: Deterministic running-status and pace-following logic with synthetic scenarios.
+
+### Creative and game-development tools
+
+- **[Itinerary Route Timeline](https://github.com/najsy12-arch/itinerary-route-timeline)**: Distance-based route sampling for itinerary animations, without maps, tiles or API keys.
+- **[Godot Headless Smoke Runner](https://github.com/najsy12-arch/godot-headless-smoke)**: Run a Godot project without a window and check exit status, errors and a success marker.
+- **[Procedural Room Furniture](https://github.com/najsy12-arch/procedural-room-furniture)**: Create sofa, armchair, coffee-table and pouf meshes from Three.js primitives; no real home layout.
+
+### Public demos
+
+- **[Academy AI Lesson Review](https://github.com/najsy12-arch/academy-ai-lesson-review)**: Demo using synthetic data, not records from a real academy.
+- **[Our Run](https://github.com/najsy12-arch/our_run)**: A small public one-page demo.
+
+<!-- public-projects:end -->
 
 ## Key results
 
@@ -223,29 +255,24 @@ flowchart LR
 
 ---
 
-## Open source direction
+## Future source releases
 
-Two small repositories are public today: [academy-ai-lesson-review](https://github.com/najsy12-arch/academy-ai-lesson-review) (a demo with mock data) and [our_run](https://github.com/najsy12-arch/our_run) (a one-page demo). My main commercial and internal projects stay private. I plan to release the reusable, standalone parts below as open source; they do not depend on private data. These are **plans**, not released software yet.
+Candidates only, not published or committed to a release date. Production code and private data remain separate.
 
 | Candidate | From | What it would do |
 |---|---|---|
-| **Korean math typesetting kit** | MathDuck | Line-breaking rules for math in Korean text, answer-grid layout, repair of common LaTeX/JSON mistakes in LLM output |
 | **Verified LLM problem generator** | MathDuck | Generate → solve blind → compare → regenerate loop, with a pass/fix/reject log format |
 | **Safe SVG for AI-drawn figures** | MathDuck | Allow-list SVG sanitizer + safe math-expression evaluator (no `eval`) |
 | **Lightweight Postgres undo** | MathDuck | Back up only the rows a script will change; one-command restore |
-| **Godot headless smoke test** | Hero Defense | Auto-play the game headlessly before every push and fail on any error log |
 | **Procedural game sound synth** | Cheonmyeong | Rights-free sound effects and music generated in code |
 | **Agent operations kit** | All repos | Templates for `STATUS.md`/`HANDOFF.md`, agent role docs and approval rules |
-
-Before publishing any of these I will strip private data, add tests and a license (MIT for code), and write usage docs.
 
 ## Next
 
 - Verify the question-bank numbers directly against the live database and record human review status.
 - Android production release for the apps now in closed testing.
 - Improve retention in the study room (7-day return 12–20%).
-- Extract the math typesetting kit as the first open-source package.
 
 ---
 
-<sub>Numbers come from Git history and project records as of Nov 30, 2026. Anything not verified is labeled as such. No source code, student data, academy data, copyrighted problem text or family financial data is included in this repository.</sub>
+<sub>Numbers come from Git history and project records as of Nov 30, 2026. Anything not verified is labeled as such. No production app source code, student data, academy data, copyrighted problem text or family financial data is included in this repository.</sub>

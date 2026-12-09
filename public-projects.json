@@ -1,0 +1,92 @@
+[
+  {
+    "repo": "korean-math-typesetting",
+    "en": "Korean Math Typesetting Kit",
+    "ko": "한국어 수식 줄바꿈",
+    "summaryEn": "Line-break hints for Korean text and LaTeX, including attached particles and top-level equations.",
+    "summaryKo": "한국어 조사와 LaTeX 수식을 묶고 긴 식의 줄바꿈 후보를 계산합니다.",
+    "group": "education",
+    "kind": "preview"
+  },
+  {
+    "repo": "korean-receipt-total-parser",
+    "en": "Korean Receipt Total Parser",
+    "ko": "한국어 영수증 결제금액 파서",
+    "summaryEn": "Extract explicit KRW totals from receipt text, withhold ambiguous values and use synthetic examples only.",
+    "summaryKo": "영수증 텍스트에서 원화 결제금액을 찾고 애매하면 비워둡니다. 예제는 가짜 데이터만 사용합니다.",
+    "group": "education",
+    "kind": "preview"
+  },
+  {
+    "repo": "focus-session-lock-kit",
+    "en": "Focus Session Lock Kit",
+    "ko": "집중 세션 잠금 규칙",
+    "summaryEn": "Policy-only rules for immediate, delayed and timed release; no device monitoring or native blocker.",
+    "summaryKo": "즉시·지연·정시 해제 규칙만 담았습니다. 기기 감시나 실제 차단 기능은 없습니다.",
+    "group": "focus",
+    "kind": "preview"
+  },
+  {
+    "repo": "resumable-session-clock",
+    "en": "Resumable Session Clock",
+    "ko": "복원 가능한 세션 타이머",
+    "summaryEn": "Timestamp-based pause, resume and restore without relying on background ticks.",
+    "summaryKo": "백그라운드 타이머에 의존하지 않고, 시각 기록으로 일시 정지·재개·복원을 계산합니다.",
+    "group": "focus",
+    "kind": "preview"
+  },
+  {
+    "repo": "running-pace-engine",
+    "en": "Running Pace Engine",
+    "ko": "러닝 페이스 엔진",
+    "summaryEn": "Deterministic running-status and pace-following logic with synthetic scenarios.",
+    "summaryKo": "러닝 상태와 페이스메이커 추종을 계산합니다. 테스트는 합성 시나리오만 사용합니다.",
+    "group": "focus",
+    "kind": "preview"
+  },
+  {
+    "repo": "itinerary-route-timeline",
+    "en": "Itinerary Route Timeline",
+    "ko": "여행 경로 타임라인",
+    "summaryEn": "Distance-based route sampling for itinerary animations, without maps, tiles or API keys.",
+    "summaryKo": "지도·타일·API 키 없이 거리 기준으로 경로 애니메이션의 위치를 계산합니다.",
+    "group": "creative",
+    "kind": "preview"
+  },
+  {
+    "repo": "godot-headless-smoke",
+    "en": "Godot Headless Smoke Runner",
+    "ko": "Godot 헤드리스 실행 검사",
+    "summaryEn": "Run a Godot project without a window and check exit status, errors and a success marker.",
+    "summaryKo": "창 없이 Godot 프로젝트를 실행해 종료 상태·오류·성공 로그를 확인합니다.",
+    "group": "creative",
+    "kind": "preview"
+  },
+  {
+    "repo": "procedural-room-furniture",
+    "en": "Procedural Room Furniture",
+    "ko": "절차적으로 만드는 3D 가구",
+    "summaryEn": "Create sofa, armchair, coffee-table and pouf meshes from Three.js primitives; no real home layout.",
+    "summaryKo": "Three.js 기본 도형으로 소파·의자·테이블 등 가구를 만듭니다. 실제 집 구조는 포함하지 않습니다.",
+    "group": "creative",
+    "kind": "preview"
+  },
+  {
+    "repo": "academy-ai-lesson-review",
+    "en": "Academy AI Lesson Review",
+    "ko": "학원 AI 수업 리뷰 데모",
+    "summaryEn": "Demo using synthetic data, not records from a real academy.",
+    "summaryKo": "실제 학원 기록 대신 가상 데이터로 보여주는 데모입니다.",
+    "group": "demo",
+    "kind": "demo"
+  },
+  {
+    "repo": "our_run",
+    "en": "Our Run",
+    "ko": "Our Run 한 페이지 데모",
+    "summaryEn": "A small public one-page demo.",
+    "summaryKo": "공개된 소규모 한 페이지 데모입니다.",
+    "group": "demo",
+    "kind": "demo"
+  }
+]
