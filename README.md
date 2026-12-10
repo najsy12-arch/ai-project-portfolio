@@ -33,6 +33,7 @@ I publish standalone tools with examples and tests while keeping production apps
 - **[Focus Session Lock Kit](https://github.com/najsy12-arch/focus-session-lock-kit)**: Focus lock and release rules, plus own-app away signals and seat hold for web and Capacitor; no other-app monitoring.
 - **[Resumable Session Clock](https://github.com/najsy12-arch/resumable-session-clock)**: Timestamp-based pause, resume and restore without relying on background ticks.
 - **[Running Pace Engine](https://github.com/najsy12-arch/running-pace-engine)**: Deterministic running-status and pace-following logic with synthetic scenarios.
+- **[Watch-to-Phone Handoff](https://github.com/najsy12-arch/watch-to-phone-handoff)**: An offline simulator for app availability, account confirmation, cancellation, and expiry. No real devices or authentication.
 
 ### Creative and game-development tools
 

@@ -45,6 +45,15 @@
     "kind": "preview"
   },
   {
+    "repo": "watch-to-phone-handoff",
+    "en": "Watch-to-Phone Handoff",
+    "ko": "워치에서 휴대폰으로 연결 넘기기",
+    "summaryEn": "An offline simulator for app availability, account confirmation, cancellation, and expiry. No real devices or authentication.",
+    "summaryKo": "앱 설치 여부, 계정 확인, 취소, 만료를 다루는 오프라인 예제입니다. 실제 기기 연결이나 인증은 하지 않습니다.",
+    "group": "focus",
+    "kind": "preview"
+  },
+  {
     "repo": "itinerary-route-timeline",
     "en": "Itinerary Route Timeline",
     "ko": "여행 경로 타임라인",
