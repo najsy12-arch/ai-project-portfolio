@@ -3,8 +3,8 @@
     "repo": "korean-math-typesetting",
     "en": "Korean Math Typesetting Kit",
     "ko": "한국어 수식 줄바꿈",
-    "summaryEn": "Korean and LaTeX line-breaking rules, an interactive text demo, and monochrome SVG examples for worksheet graphs.",
-    "summaryKo": "한글·LaTeX 수식 줄바꿈 규칙과 직접 문장을 넣어보는 데모, 흑백 시험지용 SVG 그래프 예제를 제공합니다.",
+    "summaryEn": "Korean and LaTeX line-break hints, a text demo, and grayscale worksheet SVGs with a single-point label that avoids nearby graph elements when possible.",
+    "summaryKo": "한글·LaTeX 수식 줄바꿈 데모와 흑백 시험지 그래프 예제입니다. 점 이름은 곡선과 축을 피하는 위치를 우선 찾습니다.",
     "group": "education",
     "kind": "preview"
   },
