@@ -5,6 +5,7 @@
     "ko": "한국어 수식 줄바꿈",
     "summaryEn": "Korean and LaTeX line-break hints, a text demo, and grayscale worksheet SVGs with a single-point label that avoids nearby graph elements when possible.",
     "summaryKo": "한글·LaTeX 수식 줄바꿈 데모와 흑백 시험지 그래프 예제입니다. 점 이름은 곡선과 축을 피하는 위치를 우선 찾습니다.",
+    "demoUrl": "https://korean-math-typesetting-demo.vercel.app/",
     "group": "education",
     "kind": "preview"
   },

@@ -17,6 +17,10 @@ for (const e of entries) {
       !["en","ko","summaryEn","summaryKo"].every(k => typeof e[k] === "string" && e[k].trim() && !/[\[\]<>\r\n]/.test(e[k]))) {
     throw new Error("Invalid or duplicate catalog entry: " + e.repo);
   }
+  if (e.demoUrl != null &&
+      (typeof e.demoUrl !== "string" || !/^https:\/\/[a-zA-Z0-9.-]+\/[a-zA-Z0-9_./-]*$/.test(e.demoUrl))) {
+    throw new Error("Invalid demo URL: " + e.repo);
+  }
   names.add(e.repo);
 }
 const start = "<!-- public-projects:start -->", end = "<!-- public-projects:end -->";
@@ -31,7 +35,7 @@ for (const [path, ko] of [["README.md", false], ["README.ko.md", true]]) {
     if (!selected.length) return "";
     return "### " + (ko ? kr : en) + "\n\n" +
       selected.map(e => "- **[" + (ko ? e.ko : e.en) + "](https://github.com/najsy12-arch/" + e.repo + ")**: " +
-        (ko ? e.summaryKo : e.summaryEn)).join("\n");
+        (ko ? e.summaryKo : e.summaryEn) + (e.demoUrl ? " [" + (ko ? "바로 체험하기" : "Try it live") + "](" + e.demoUrl + ")" : "")).join("\n");
   }).filter(Boolean).join("\n\n");
   const updated = source.slice(0,a) + start + "\n\n" + parts + "\n\n" + source.slice(b);
   if (process.argv.includes("--check")) {

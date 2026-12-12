@@ -25,7 +25,7 @@
 
 ### 교육·문서 도구
 
-- **[한국어 수식 줄바꿈](https://github.com/najsy12-arch/korean-math-typesetting)**: 한글·LaTeX 수식 줄바꿈 데모와 흑백 시험지 그래프 예제입니다. 점 이름은 곡선과 축을 피하는 위치를 우선 찾습니다.
+- **[한국어 수식 줄바꿈](https://github.com/najsy12-arch/korean-math-typesetting)**: 한글·LaTeX 수식 줄바꿈 데모와 흑백 시험지 그래프 예제입니다. 점 이름은 곡선과 축을 피하는 위치를 우선 찾습니다. [바로 체험하기](https://korean-math-typesetting-demo.vercel.app/)
 - **[한국어 영수증 결제금액 파서](https://github.com/najsy12-arch/korean-receipt-total-parser)**: 영수증 텍스트에서 원화 결제금액을 찾고 애매하면 비워둡니다. 예제는 가짜 데이터만 사용합니다.
 
 ### 집중·활동 도구
